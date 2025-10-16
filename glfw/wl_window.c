@@ -1054,11 +1054,10 @@ layer_set_properties(const _GLFWwindow *window, bool during_creation, uint32_t w
                 case GLFW_EDGE_CENTER:
                     break;
                 case GLFW_EDGE_CENTER_SIZED:
-                    which_anchor = 0;
                     panel_width = width; panel_height = height;
                     break;
                 case GLFW_EDGE_NONE:
-                    which_anchor = ZWLR_LAYER_SURFACE_V1_ANCHOR_LEFT | ZWLR_LAYER_SURFACE_V1_ANCHOR_TOP;
+                    which_anchor = 0;
                     panel_width = width; panel_height = height;
                     break;
             }
